@@ -42,8 +42,8 @@ $total = 0;
                 <th>Peminjam</th>
                 <th>NIM</th>
                 <th>Alat</th>
-                <th>Tgl Pinjam</th>
-                <th>Tgl Kembali</th>
+                <th>Tanggal Pinjam</th>
+                <th>Tanggal Kembali</th>
                 <th>Status</th>
                 <th>Denda</th>
             </tr>
